@@ -291,8 +291,8 @@ export class BattleView {
 
     // Set sprite image based on pokemon name and side
     const spriteUrl = side === 'player' 
-      ? `/assets/public/images/sprites/${pokemon.name.toLowerCase()}/${pokemon.name.toLowerCase()}_back.gif`
-      : `/assets/public/images/sprites/${pokemon.name.toLowerCase()}/${pokemon.name.toLowerCase()}_face.gif`;   
+      ? `/images/sprites/${pokemon.name.toLowerCase()}/${pokemon.name.toLowerCase()}_back.gif`
+      : `/images/sprites/${pokemon.name.toLowerCase()}/${pokemon.name.toLowerCase()}_face.gif`;   
     spriteContainer.style.backgroundImage = `url('${spriteUrl}')`;
     
     // Create data container only if it doesn't exist

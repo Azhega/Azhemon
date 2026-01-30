@@ -32,7 +32,7 @@
   display: grid;
   grid-template-rows: 1fr 1fr;
   flex: 1;
-  background-image: url('/src/public/images/backgrounds/iris-battle-background.png');
+  background-image: url('/images/backgrounds/iris-battle-background.png');
   background-size: contain;
   background-position: center center;
   background-repeat: no-repeat;
